@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <!-- PB-Logo-Muster: dunkle Kachel, Symbol als Strich in der Farbe des Plugins -->
+  <rect x="4" y="4" width="248" height="248" rx="56" fill="#111111"/>
+  <rect x="4.5" y="4.5" width="247" height="247" rx="55.5" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+  <g fill="none" stroke="#ffc23d" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Tape Stop: Welle, die immer langsamer wird und ausläuft -->
+    <path d="M44 128 C52 92 60 92 68 128 C76 164 86 164 96 128 C108 86 124 86 138 128 C154 172 180 172 212 140"/>
+  </g>
+</svg>
